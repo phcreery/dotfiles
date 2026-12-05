@@ -5,9 +5,6 @@ crop:01:perspect
 crop:01:crop
 crop:01:rotate
 llap:01:clarity
-llap:01:shadows
-llap:01:hilights
-denoise:01:strength
 rt:01:cam
 quake:main:cam
 preset:rot 0:r000
@@ -18,3 +15,5 @@ preset:wb cam:whitebalance-camera
 preset:wb D65:whitebalance-D65
 preset:filmsim:filmsim
 preset:cnn denoise:jddcnn
+colour:01:temp
+colour:01:white

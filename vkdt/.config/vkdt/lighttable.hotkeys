@@ -1,6 +1,7 @@
 v2
 tag:341 84 0 0
 select all:341 65 0 0
+select none:340 65 0 0
 export:341 83 0 0
 copy:341 67 0 0
 paste history:341 86 0 0
