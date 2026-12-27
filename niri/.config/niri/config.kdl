@@ -450,9 +450,9 @@ binds {
     // Mod+Ctrl+Up    { focus-monitor-up; }
     Mod+Ctrl+Right { focus-monitor-right; }
     Mod+Ctrl+H     { focus-monitor-left; }
-    Mod+Ctrl+J     { focus-monitor-down; }
+    // Mod+Ctrl+J     { focus-monitor-down; }
     // Mod+Ctrl+K     { focus-monitor-up; }
-    // Mod+Ctrl+L     { focus-monitor-right; }
+    Mod+Ctrl+L     { focus-monitor-right; }
 
     Mod+Shift+Ctrl+Left  { move-column-to-monitor-left; }
     // Mod+Shift+Ctrl+Down  { move-column-to-monitor-down; }

@@ -17,3 +17,4 @@ preset:filmsim:filmsim
 preset:cnn denoise:jddcnn
 colour:01:temp
 colour:01:white
+filmsim:01:scne ill
